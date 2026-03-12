@@ -1,0 +1,20 @@
+span {
+  cursor: pointer;
+  margin: 5px;
+  font-size: 40px;
+  transition:
+    transform 0.2s ease,
+    color 0.2s ease;
+}
+
+span:hover {
+  transform: scale(1.2);
+}
+
+.active {
+  color: #ffc107;
+}
+
+.inactive {
+  color: #e4e5e9;
+}
